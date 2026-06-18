@@ -1,0 +1,4 @@
+mcp 
+jira
+ pydantic 
+ python-dotenv
