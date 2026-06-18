@@ -1,0 +1,3 @@
+JIRA_API_TOKEN=your_jira_api_token
+JIRA_SERVER=https://example.atlassian.net
+EMAIL=your_email
